@@ -22,7 +22,7 @@ flowchart LR
 Eine lokal betriebene ETL-Pipeline pollt regelmäßig die aktuellen Leistungs- und Verbrauchswerte über die REST-API des Kostal-Wechselrichters, bereinigt die JSON-Antworten und schreibt sie in ein relationales Zeitreihen-Schema in **PostgreSQL**. Darauf aufbauend visualisiert **Power BI** die wichtigsten Energie-KPIs im Zeitverlauf.
 
 ```text
-Koastal-Solar-Data-Pipeline/
+kostal-solar-data-pipeline/
 ├── README.md                  # Projektdokumentation & Architektur-Überblick
 ├── assets/                    # Workflow-Screenshots & Power BI Dashboard-Ansichten
 ├── postman/                   # Exportierte Postman-Collection & Umgebungsvorlage
